@@ -96,7 +96,7 @@ func NewConfiguration() *Configuration {
 		Debug:         false,
 		Servers: ServerConfigurations{
 			{
-				URL:         "https://api.phoenixnap.com/solutions/rancher/v1beta",
+				URL:         "https://api.phoenixnap.com/solutions/rancher/v1",
 				Description: "No description provided",
 			},
 		},
