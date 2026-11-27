@@ -136,7 +136,7 @@ func (r ApiInvoicesGetRequest) Offset(offset int32) ApiInvoicesGetRequest {
 	return r
 }
 
-// If a sortField is requested, pagination will be done after sorting. Default sorting is by number.
+// If a sortField is requested, pagination will be done after sorting. Default sorting is by sentOn.
 func (r ApiInvoicesGetRequest) SortField(sortField string) ApiInvoicesGetRequest {
 	r.sortField = &sortField
 	return r

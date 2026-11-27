@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **Currency** | **string** | The currency of the invoice. Currently, this field should be set to &#x60;EUR&#x60; or &#x60;USD&#x60;. | 
 **Amount** | **float32** | The invoice amount. | 
 **OutstandingAmount** | **float32** | The invoice outstanding amount. | 
-**Status** | **string** | The status of the invoice. Currently, this field should be set to &#x60;PAID&#x60;, &#x60;OVERDUE&#x60;, &#x60;PROCESSING_PAYMENT&#x60;, or &#x60;UNPAID&#x60;. | 
+**Status** | **string** | The status of the invoice. Currently, this field should be set to &#x60;PAID&#x60;, &#x60;OVERDUE&#x60;, &#x60;PAYMENT_PROCESSING&#x60;, or &#x60;UNPAID&#x60;. | 
 **SentOn** | **time.Time** | Date and time when the invoice was sent. | 
 **DueDate** | **time.Time** | Date and time when the invoice payment is due. | 
 

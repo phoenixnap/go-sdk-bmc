@@ -32,7 +32,7 @@ type Invoice struct {
 	Amount float32 `json:"amount"`
 	// The invoice outstanding amount.
 	OutstandingAmount float32 `json:"outstandingAmount"`
-	// The status of the invoice. Currently, this field should be set to `PAID`, `OVERDUE`, `PROCESSING_PAYMENT`, or `UNPAID`.
+	// The status of the invoice. Currently, this field should be set to `PAID`, `OVERDUE`, `PAYMENT_PROCESSING`, or `UNPAID`.
 	Status string `json:"status"`
 	// Date and time when the invoice was sent.
 	SentOn time.Time `json:"sentOn"`

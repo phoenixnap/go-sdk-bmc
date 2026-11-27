@@ -39,7 +39,7 @@ func main() {
 	sentOnTo := time.Now() // time.Time | Maximum value to filter invoices by sent on date. (optional)
 	limit := int32(25) // int32 | The limit of the number of results returned. The number of records returned may be smaller than the limit. (optional) (default to 100)
 	offset := int32(5) // int32 | The number of items to skip in the results. (optional) (default to 0)
-	sortField := "sortField_example" // string | If a sortField is requested, pagination will be done after sorting. Default sorting is by number. (optional) (default to "sentOn")
+	sortField := "sortField_example" // string | If a sortField is requested, pagination will be done after sorting. Default sorting is by sentOn. (optional) (default to "sentOn")
 	sortDirection := "sortDirection_example" // string | Sort Given Field depending on the desired direction. Default sorting is descending. (optional) (default to "DESC")
 
 	configuration := openapiclient.NewConfiguration()
@@ -71,7 +71,7 @@ Name | Type | Description  | Notes
  **sentOnTo** | **time.Time** | Maximum value to filter invoices by sent on date. | 
  **limit** | **int32** | The limit of the number of results returned. The number of records returned may be smaller than the limit. | [default to 100]
  **offset** | **int32** | The number of items to skip in the results. | [default to 0]
- **sortField** | **string** | If a sortField is requested, pagination will be done after sorting. Default sorting is by number. | [default to &quot;sentOn&quot;]
+ **sortField** | **string** | If a sortField is requested, pagination will be done after sorting. Default sorting is by sentOn. | [default to &quot;sentOn&quot;]
  **sortDirection** | **string** | Sort Given Field depending on the desired direction. Default sorting is descending. | [default to &quot;DESC&quot;]
 
 ### Return type

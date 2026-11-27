@@ -8,7 +8,7 @@ Knowledge base articles to help you can be found
 <a href='https://phoenixnap.com/kb/rancher-bmc-integration-kubernetes' target='_blank'>here</a>
 </span><br>
 <br>
-<b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1beta)</b>
+<b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1)</b>
 
 
 ## Overview
