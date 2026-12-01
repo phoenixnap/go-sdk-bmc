@@ -3712,7 +3712,7 @@ components:
           example: my-server
           maxLength: 100
           minLength: 1
-          pattern: "[a-zA-Z0-9().-]+"
+          pattern: "^[a-zA-Z0-9().-]+$"
           type: string
       type: object
     RelinquishIpBlock:
@@ -4052,13 +4052,13 @@ components:
           example: sshkey-name-01
           maxLength: 100
           minLength: 1
-          pattern: ^(?!\s*$).+
+          pattern: ^(?!\s*$).+$
           type: string
         key:
           description: SSH key actual key value.
           example: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDF9LdAFElNCi7JoWh6KUcchrJ2Gac1aqGRPpdZNowObpRtmiRCecAMb7bUgNAaNfcmwiQi7tos9TlnFgprIcfMWb8MSs3ABYHmBgqEEt3RWYf0fAc9CsIpJdMCUG28TPGTlRXCEUVNKgLMdcseAlJoGp1CgbHWIN65fB3he3kAZcfpPn5mapV0tsl2p+ZyuAGRYdn5dJv2RZDHUZBkOeUobwsij+weHCKAFmKQKtCP7ybgVHaQjAPrj8MGnk1jBbjDt5ws+Be+9JNjQJee9zCKbAOsIo3i+GcUIkrw5jxPU/RTGlWBcemPaKHdciSzGcjWboapzIy49qypQhZe1U75
             user@my_ip
-          pattern: ^(?!\s*$).+
+          pattern: ^(?!\s*$).+$
           type: string
       required:
       - default
@@ -4082,7 +4082,7 @@ components:
           example: sshkey-name-01
           maxLength: 100
           minLength: 1
-          pattern: ^(?!\s*$).+
+          pattern: ^(?!\s*$).+$
           type: string
       required:
       - default

@@ -419,7 +419,7 @@ components:
         lastFourDigits:
           description: The last four digits of the card number.
           example: "5666"
-          pattern: "\\d{4}$"
+          pattern: "^\\d{4}$"
           type: string
       required:
       - cardType

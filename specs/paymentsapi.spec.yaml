@@ -225,7 +225,7 @@ components:
         lastFourDigits:
           description: The last four digits of the card number.
           type: string
-          pattern: \d{4}$
+          pattern: ^\d{4}$
           example: '5666'
     PaginatedResponse:
       type: object
