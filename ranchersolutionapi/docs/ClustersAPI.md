@@ -1,6 +1,6 @@
 # \ClustersAPI
 
-All URIs are relative to *https://api.phoenixnap.com/solutions/rancher/v1*
+All URIs are relative to *https://api.phoenixnap.com/solutions/rancher/v1beta*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
