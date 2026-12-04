@@ -8,7 +8,7 @@ Knowledge base articles to help you can be found
 <a href='https://phoenixnap.com/kb/rancher-bmc-integration-kubernetes' target='_blank'>here</a>
 </span><br>
 <br>
-<b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1beta)</b>
+<b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1betabeta)</b>
 
 
 ## Overview
@@ -82,7 +82,7 @@ ctx = context.WithValue(context.Background(), ranchersolutionapi.ContextOperatio
 
 ## Documentation for API Endpoints
 
-All URIs are relative to *https://api.phoenixnap.com/solutions/rancher/v1beta*
+All URIs are relative to *https://api.phoenixnap.com/solutions/rancher/v1betabeta*
 
 Class | Method | HTTP request | Description
 ------------ | ------------- | ------------- | -------------

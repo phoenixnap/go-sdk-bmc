@@ -13,7 +13,7 @@ info:
     <a href='https://phoenixnap.com/kb/rancher-bmc-integration-kubernetes' target='_blank'>here</a>
     </span><br>
     <br>
-    <b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1beta)</b>
+    <b>All URLs are relative to (https://api.phoenixnap.com/solutions/rancher/v1betabeta)</b>
   license:
     name: Apache 2.0
     url: https://www.apache.org/licenses/LICENSE-2.0.html
@@ -21,7 +21,7 @@ info:
   title: Rancher Solution API
   version: "0.1"
 servers:
-- url: https://api.phoenixnap.com/solutions/rancher/v1beta
+- url: https://api.phoenixnap.com/solutions/rancher/v1betabeta
 security:
 - OAuth2:
   - bmc
